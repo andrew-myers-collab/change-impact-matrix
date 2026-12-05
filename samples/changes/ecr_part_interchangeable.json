@@ -1,0 +1,12 @@
+{
+  "change_id": "ECR-DEMO-002",
+  "title": "Bracket surface finish",
+  "changed": [
+    {
+      "id": "DEMO-3001",
+      "from_rev": "B",
+      "to_rev": "C",
+      "interchangeable": true
+    }
+  ]
+}

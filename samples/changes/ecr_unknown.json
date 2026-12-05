@@ -1,0 +1,12 @@
+{
+  "change_id": "ECR-DEMO-004",
+  "title": "Unknown part",
+  "changed": [
+    {
+      "id": "DEMO-9998",
+      "from_rev": "A",
+      "to_rev": "B",
+      "interchangeable": false
+    }
+  ]
+}

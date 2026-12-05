@@ -1,0 +1,29 @@
+id,kind,rev,status,title
+DEMO-1000,item,A,released,Demo finished unit
+DEMO-2001,item,A,released,Demo upper subassembly
+DEMO-2002,item,A,released,Demo lower subassembly
+DEMO-3001,item,B,released,Demo bracket
+DEMO-3002,item,A,released,Demo plate
+DEMO-3003,item,A,released,Demo screw
+DEMO-3004,item,A,released,Demo housing
+DEMO-3005,item,A,released,Demo spacer
+DEMO-3006,item,A,released,Demo gasket
+LBL-1000,label,A,released,Demo unit label
+DOC-DWG-1000,document,A,released,Drawing demo finished unit
+DOC-DWG-2001,document,A,released,Drawing demo upper subassembly
+DOC-DWG-2002,document,A,released,Drawing demo lower subassembly
+DOC-DWG-3001,document,B,released,Drawing demo bracket
+DOC-DWG-3001-OLD,document,A,obsolete,Old drawing demo bracket
+DOC-DWG-3002,document,A,released,Drawing demo plate
+DOC-DWG-3003,document,A,released,Drawing demo screw
+DOC-DWG-3004,document,A,released,Drawing demo housing
+DOC-DWG-3006,document,A,released,Drawing demo gasket
+DOC-WI-020,document,B,released,Work instruction upper assembly
+DOC-WI-030,document,A,released,Work instruction final assembly
+DOC-WI-099,document,A,draft,Work instruction with broken link
+DOC-SPEC-010,document,A,released,Demo material specification
+DOC-SPEC-011,document,A,released,Demo label specification
+PROC-ASSY-01,process,A,released,Demo upper assembly process
+VAL-OQ-01,validation,A,released,Demo OQ upper assembly
+VAL-TMV-02,validation,A,released,Demo test method validation
+VAL-PQ-03,validation,A,released,Demo PQ lower subassembly

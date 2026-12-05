@@ -1,0 +1,12 @@
+{
+  "change_id": "ECR-DEMO-001",
+  "title": "Thicker bracket",
+  "changed": [
+    {
+      "id": "DEMO-3001",
+      "from_rev": "B",
+      "to_rev": "C",
+      "interchangeable": false
+    }
+  ]
+}

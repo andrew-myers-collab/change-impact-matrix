@@ -1,0 +1,11 @@
+{
+  "change_id": "ECR-DEMO-003",
+  "title": "Material spec update",
+  "changed": [
+    {
+      "id": "DOC-SPEC-010",
+      "from_rev": "A",
+      "to_rev": "B"
+    }
+  ]
+}
