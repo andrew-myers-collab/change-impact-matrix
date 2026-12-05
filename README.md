@@ -1,5 +1,7 @@
 # change-impact-matrix
 
+[![ci](https://github.com/andrew-myers-collab/change-impact-matrix/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/change-impact-matrix/actions/workflows/ci.yml)
+
 ## Problem
 
 An engineering change to one part or document can reach drawings, procedures, validations, labels, and stock in many places. An impact assessment done from memory misses some of them. This tool starts from the changed parts or documents, walks the bill of material (BOM) upward and a link register outward, and prints an impact matrix. Each row shows one affected object, the path that reaches it from a changed object, and the action type that a person must assess. It uses the Python standard library only.
